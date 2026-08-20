@@ -1,0 +1,29 @@
+{
+  "name": "safe-items",
+  "source": "GM Core, Building Creatures",
+  "description": "Safe item level recommendations for creatures by creature level.",
+  "rows": [
+    {"level": 3, "safeItemLevel": 0},
+    {"level": 4, "safeItemLevel": 1},
+    {"level": 5, "safeItemLevel": 1},
+    {"level": 6, "safeItemLevel": 2},
+    {"level": 7, "safeItemLevel": 3},
+    {"level": 8, "safeItemLevel": 4},
+    {"level": 9, "safeItemLevel": 5},
+    {"level": 10, "safeItemLevel": 6},
+    {"level": 11, "safeItemLevel": 7},
+    {"level": 12, "safeItemLevel": 8},
+    {"level": 13, "safeItemLevel": 9},
+    {"level": 14, "safeItemLevel": 10},
+    {"level": 15, "safeItemLevel": 11},
+    {"level": 16, "safeItemLevel": 12},
+    {"level": 17, "safeItemLevel": 13},
+    {"level": 18, "safeItemLevel": 14},
+    {"level": 19, "safeItemLevel": 15},
+    {"level": 20, "safeItemLevel": 16},
+    {"level": 21, "safeItemLevel": 17},
+    {"level": 22, "safeItemLevel": 18},
+    {"level": 23, "safeItemLevel": 19},
+    {"level": 24, "safeItemLevel": 20}
+  ]
+}

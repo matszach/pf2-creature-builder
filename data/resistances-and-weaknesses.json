@@ -1,0 +1,33 @@
+{
+  "name": "resistances-and-weaknesses",
+  "source": "GM Core, Building Creatures",
+  "description": "Resistance and weakness benchmark ranges by creature level.",
+  "rows": [
+    {"level": -1, "maximum": 1, "minimum": 1},
+    {"level": 0, "maximum": 3, "minimum": 1},
+    {"level": 1, "maximum": 3, "minimum": 2},
+    {"level": 2, "maximum": 5, "minimum": 2},
+    {"level": 3, "maximum": 6, "minimum": 3},
+    {"level": 4, "maximum": 7, "minimum": 4},
+    {"level": 5, "maximum": 8, "minimum": 5},
+    {"level": 6, "maximum": 9, "minimum": 5},
+    {"level": 7, "maximum": 10, "minimum": 6},
+    {"level": 8, "maximum": 11, "minimum": 6},
+    {"level": 9, "maximum": 12, "minimum": 7},
+    {"level": 10, "maximum": 13, "minimum": 7},
+    {"level": 11, "maximum": 14, "minimum": 8},
+    {"level": 12, "maximum": 15, "minimum": 8},
+    {"level": 13, "maximum": 16, "minimum": 9},
+    {"level": 14, "maximum": 17, "minimum": 9},
+    {"level": 15, "maximum": 18, "minimum": 10},
+    {"level": 16, "maximum": 19, "minimum": 10},
+    {"level": 17, "maximum": 20, "minimum": 10},
+    {"level": 18, "maximum": 20, "minimum": 10},
+    {"level": 19, "maximum": 21, "minimum": 11},
+    {"level": 20, "maximum": 22, "minimum": 11},
+    {"level": 21, "maximum": 22, "minimum": 12},
+    {"level": 22, "maximum": 23, "minimum": 12},
+    {"level": 23, "maximum": 24, "minimum": 13},
+    {"level": 24, "maximum": 24, "minimum": 13}
+  ]
+}

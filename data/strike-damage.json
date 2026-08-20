@@ -1,0 +1,33 @@
+{
+  "name": "strike-damage",
+  "source": "GM Core, Building Creatures",
+  "description": "Strike damage benchmark expressions by creature level.",
+  "rows": [
+    {"level": -1, "extreme": "1d6+1 (4)", "high": "1d4+1 (3)", "moderate": "1d4 (3)", "low": "1d4 (2)"},
+    {"level": 0, "extreme": "1d6+3 (6)", "high": "1d6+2 (5)", "moderate": "1d4+2 (4)", "low": "1d4+1 (3)"},
+    {"level": 1, "extreme": "1d8+4 (8)", "high": "1d6+3 (6)", "moderate": "1d6+2 (5)", "low": "1d4+2 (4)"},
+    {"level": 2, "extreme": "1d12+4 (11)", "high": "1d10+4 (9)", "moderate": "1d8+4 (8)", "low": "1d6+3 (6)"},
+    {"level": 3, "extreme": "1d12+8 (15)", "high": "1d10+6 (12)", "moderate": "1d8+6 (10)", "low": "1d6+5 (8)"},
+    {"level": 4, "extreme": "2d10+7 (18)", "high": "2d8+5 (14)", "moderate": "2d6+5 (12)", "low": "2d4+4 (9)"},
+    {"level": 5, "extreme": "2d12+7 (20)", "high": "2d8+7 (16)", "moderate": "2d6+6 (13)", "low": "2d4+6 (11)"},
+    {"level": 6, "extreme": "2d12+10 (23)", "high": "2d8+9 (18)", "moderate": "2d6+8 (15)", "low": "2d4+7 (12)"},
+    {"level": 7, "extreme": "2d12+12 (25)", "high": "2d10+9 (20)", "moderate": "2d8+8 (17)", "low": "2d6+6 (13)"},
+    {"level": 8, "extreme": "2d12+15 (28)", "high": "2d10+11 (22)", "moderate": "2d8+9 (18)", "low": "2d6+8 (15)"},
+    {"level": 9, "extreme": "2d12+17 (30)", "high": "2d10+13 (24)", "moderate": "2d8+11 (20)", "low": "2d6+9 (16)"},
+    {"level": 10, "extreme": "2d12+20 (33)", "high": "2d12+13 (26)", "moderate": "2d10+11 (22)", "low": "2d6+10 (17)"},
+    {"level": 11, "extreme": "2d12+22 (35)", "high": "2d12+15 (28)", "moderate": "2d10+12 (23)", "low": "2d8+10 (19)"},
+    {"level": 12, "extreme": "3d12+19 (38)", "high": "3d10+14 (30)", "moderate": "3d8+12 (25)", "low": "3d6+10 (20)"},
+    {"level": 13, "extreme": "3d12+21 (40)", "high": "3d10+16 (32)", "moderate": "3d8+14 (27)", "low": "3d6+11 (21)"},
+    {"level": 14, "extreme": "3d12+24 (43)", "high": "3d10+18 (34)", "moderate": "3d8+15 (28)", "low": "3d6+13 (23)"},
+    {"level": 15, "extreme": "3d12+26 (45)", "high": "3d12+17 (36)", "moderate": "3d10+14 (30)", "low": "3d6+14 (24)"},
+    {"level": 16, "extreme": "3d12+29 (48)", "high": "3d12+18 (37)", "moderate": "3d10+15 (31)", "low": "3d6+15 (25)"},
+    {"level": 17, "extreme": "3d12+31 (50)", "high": "3d12+19 (38)", "moderate": "3d10+16 (32)", "low": "3d6+16 (26)"},
+    {"level": 18, "extreme": "3d12+34 (53)", "high": "3d12+20 (40)", "moderate": "3d10+17 (33)", "low": "3d6+17 (27)"},
+    {"level": 19, "extreme": "4d12+29 (55)", "high": "4d10+20 (42)", "moderate": "4d8+17 (35)", "low": "4d6+14 (28)"},
+    {"level": 20, "extreme": "4d12+32 (58)", "high": "4d10+22 (44)", "moderate": "4d8+19 (37)", "low": "4d6+15 (29)"},
+    {"level": 21, "extreme": "4d12+34 (60)", "high": "4d10+24 (46)", "moderate": "4d8+20 (38)", "low": "4d6+17 (31)"},
+    {"level": 22, "extreme": "4d12+37 (63)", "high": "4d10+26 (48)", "moderate": "4d8+22 (40)", "low": "4d6+18 (32)"},
+    {"level": 23, "extreme": "4d12+39 (65)", "high": "4d12+24 (50)", "moderate": "4d10+20 (42)", "low": "4d6+19 (33)"},
+    {"level": 24, "extreme": "4d12+42 (68)", "high": "4d12+26 (52)", "moderate": "4d10+22 (44)", "low": "4d6+21 (35)"}
+  ]
+}
