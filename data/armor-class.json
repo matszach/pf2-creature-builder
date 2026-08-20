@@ -1,7 +1,8 @@
 {
   "name": "armor-class",
   "source": "GM Core, Building Creatures",
-  "description": "Armor Class benchmark values by creature level.",
+  "description": "Armor class benchmark values by creature level.",
+  "columns": ["level", "extreme", "high", "moderate", "low"],
   "rows": [
     {"level": -1, "extreme": 18, "high": 15, "moderate": 14, "low": 12},
     {"level": 0, "extreme": 19, "high": 16, "moderate": 15, "low": 13},

@@ -1,7 +1,8 @@
 {
   "name": "hit-points",
   "source": "GM Core, Building Creatures",
-  "description": "Hit point benchmark ranges by creature level.",
+  "description": "Hit point ranges by creature level and benchmark tier.",
+  "columns": ["level", "high", "moderate", "low"],
   "rows": [
     {"level": -1, "high": "98-76", "moderate": "75-50", "low": "49-17"},
     {"level": 0, "high": "16-14", "moderate": "13-11", "low": "10-7"},

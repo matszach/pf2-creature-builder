@@ -2,6 +2,7 @@
   "name": "saving-throws",
   "source": "GM Core, Building Creatures",
   "description": "Saving throw benchmark values by creature level.",
+  "columns": ["level", "extreme", "high", "moderate", "low", "terrible"],
   "rows": [
     {"level": -1, "extreme": 9, "high": 8, "moderate": 5, "low": 2, "terrible": 0},
     {"level": 0, "extreme": 10, "high": 9, "moderate": 6, "low": 3, "terrible": 1},

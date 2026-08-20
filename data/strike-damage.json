@@ -1,7 +1,8 @@
 {
   "name": "strike-damage",
   "source": "GM Core, Building Creatures",
-  "description": "Strike damage benchmark expressions by creature level.",
+  "description": "Strike damage benchmark values by creature level.",
+  "columns": ["level", "extreme", "high", "moderate", "low"],
   "rows": [
     {"level": -1, "extreme": "1d6+1 (4)", "high": "1d4+1 (3)", "moderate": "1d4 (3)", "low": "1d4 (2)"},
     {"level": 0, "extreme": "1d6+3 (6)", "high": "1d6+2 (5)", "moderate": "1d4+2 (4)", "low": "1d4+1 (3)"},

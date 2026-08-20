@@ -2,6 +2,7 @@
   "name": "resistances-and-weaknesses",
   "source": "GM Core, Building Creatures",
   "description": "Resistance and weakness benchmark ranges by creature level.",
+  "columns": ["level", "maximum", "minimum"],
   "rows": [
     {"level": -1, "maximum": 1, "minimum": 1},
     {"level": 0, "maximum": 3, "minimum": 1},

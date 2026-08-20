@@ -1,0 +1,38 @@
+.hello-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #1f2937, #111827 45%, #0b1120);
+  padding: 2rem;
+}
+
+.card {
+  width: min(100%, 560px);
+  padding: 3rem 2.5rem;
+  border-radius: 20px;
+  background: rgba(17, 24, 39, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.45);
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #7dd3fc;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+  color: #f8fafc;
+}
+
+.subtitle {
+  margin: 1rem 0 0;
+  color: #cbd5e1;
+  font-size: 1.05rem;
+}

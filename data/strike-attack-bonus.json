@@ -1,7 +1,8 @@
 {
   "name": "strike-attack-bonus",
   "source": "GM Core, Building Creatures",
-  "description": "Strike attack bonus benchmark values by creature level.",
+  "description": "Strike attack bonus benchmarks by creature level.",
+  "columns": ["level", "extreme", "high", "moderate", "low"],
   "rows": [
     {"level": -1, "extreme": 10, "high": 8, "moderate": 6, "low": 4},
     {"level": 0, "extreme": 10, "high": 8, "moderate": 6, "low": 4},
