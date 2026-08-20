@@ -4,8 +4,8 @@
   "description": "Hit point ranges by creature level and benchmark tier.",
   "columns": ["level", "high", "moderate", "low"],
   "rows": [
-    {"level": -1, "high": "98-76", "moderate": "75-50", "low": "49-17"},
-    {"level": 0, "high": "16-14", "moderate": "13-11", "low": "10-7"},
+    {"level": -1, "high": "9", "moderate": "8-7", "low": "6-5"},
+    {"level": 0, "high": "20-17", "moderate": "16-14", "low": "13-11"},
     {"level": 1, "high": "26-24", "moderate": "21-19", "low": "16-14"},
     {"level": 2, "high": "40-36", "moderate": "32-28", "low": "25-21"},
     {"level": 3, "high": "59-53", "moderate": "48-42", "low": "37-31"},
