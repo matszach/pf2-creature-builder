@@ -38,18 +38,47 @@ function App() {
         </div>
 
         <div className="controls">
-          <NumberSelect
-            label="Saving Throws"
-            level={selectedLevel}
-            values={benchmarks.savingThrows ?? {}}
-            options={{ rangeScale: 0.4, valuePrefix: '+' }}
-          />
-          <NumberSelect
-            label="Hit Points"
-            level={selectedLevel}
-            values={benchmarks.hp ?? {}}
-            options={{ rangeScale: 0.7, minValue: 1 }}
-          />
+          <div className="selector-row">
+            <NumberSelect
+              label="Hit Points"
+              level={selectedLevel}
+              values={benchmarks.hp ?? {}}
+              options={{ rangeScale: 0.7, minValue: 1 }}
+            />
+            <NumberSelect
+              label="Perception"
+              level={selectedLevel}
+              values={benchmarks.perception ?? {}}
+              options={{ rangeScale: 0.3, valuePrefix: '+' }}
+            />
+            <NumberSelect
+              label="Armor Class"
+              level={selectedLevel}
+              values={benchmarks.ac ?? {}}
+              options={{ rangeScale: 0.3, minValue: 1 }}
+            />
+          </div>
+
+          <div className="selector-row selector-row--saves">
+            <NumberSelect
+              label="Reflex Save"
+              level={selectedLevel}
+              values={benchmarks.savingThrows ?? {}}
+              options={{ rangeScale: 0.4, valuePrefix: '+' }}
+            />
+            <NumberSelect
+              label="Fortitude Save"
+              level={selectedLevel}
+              values={benchmarks.savingThrows ?? {}}
+              options={{ rangeScale: 0.4, valuePrefix: '+' }}
+            />
+            <NumberSelect
+              label="Will Save"
+              level={selectedLevel}
+              values={benchmarks.savingThrows ?? {}}
+              options={{ rangeScale: 0.4, valuePrefix: '+' }}
+            />
+          </div>
         </div>
       </section>
     </main>

@@ -68,7 +68,7 @@ function getTierColor(value: number, tierEntries: Array<{ key: TierKey; numbers:
   return 'inherit'
 }
 
-function NumberSelect({ label, level, values, options }: NumberSelectProps) {
+function NumberSelect({ label, values, options }: NumberSelectProps) {
   const rangeScale = options?.rangeScale ?? 0
   const minValue = options?.minValue ?? Number.NEGATIVE_INFINITY
   const valuePrefix = options?.valuePrefix ?? ''
@@ -104,11 +104,17 @@ function NumberSelect({ label, level, values, options }: NumberSelectProps) {
     (_, index) => minBound + index,
   )
 
-  const numericLevel = Number(level)
+  const allValues = tierEntries.flatMap((entry) => entry.numbers)
+  const sortedValues = [...allValues].sort((a, b) => a - b)
+  const medianValue =
+    sortedValues.length === 0
+      ? 0
+      : sortedValues.length % 2 === 0
+        ? (sortedValues[sortedValues.length / 2 - 1] + sortedValues[sortedValues.length / 2]) / 2
+        : sortedValues[Math.floor(sortedValues.length / 2)]
+
   const defaultValue =
-    (Number.isFinite(numericLevel) &&
-      valuesRange.find((value) => value === Math.round(numericLevel))) ??
-    valuesRange.find((value) => value === Math.round((maxBound + minBound) / 2)) ??
+    valuesRange.find((value) => value === Math.round(medianValue)) ??
     valuesRange[0] ??
     0
 
