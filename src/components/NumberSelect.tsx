@@ -90,7 +90,10 @@ function NumberSelect({ label, level, values, rangeScale = 0 }: NumberSelectProp
     (_, index) => minBound + index,
   )
 
+  const numericLevel = Number(level)
   const defaultValue =
+    (Number.isFinite(numericLevel) &&
+      options.find((value) => value === Math.round(numericLevel))) ??
     options.find((value) => value === Math.round((maxBound + minBound) / 2)) ??
     options[0] ??
     0
@@ -99,10 +102,9 @@ function NumberSelect({ label, level, values, rangeScale = 0 }: NumberSelectProp
     <div className="tier-select">
       <div className="tier-select__header">
         <span className="tier-select__label">{label}</span>
-        <span className="tier-select__level">Level {level}</span>
       </div>
 
-      <select defaultValue={String(defaultValue)} className="tier-select__control">
+      <select value={String(defaultValue)} className="tier-select__control">
         {options.map((value) => {
           const color = getTierColor(value, tierEntries)
 
