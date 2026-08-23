@@ -42,9 +42,14 @@ function App() {
             label="Saving Throws"
             level={selectedLevel}
             values={benchmarks.savingThrows ?? {}}
-            rangeScale={0.4}
+            options={{ rangeScale: 0.4, valuePrefix: '+' }}
           />
-          <NumberSelect label="Hit Points" level={selectedLevel} values={benchmarks.hp ?? {}} rangeScale={0.7} />
+          <NumberSelect
+            label="Hit Points"
+            level={selectedLevel}
+            values={benchmarks.hp ?? {}}
+            options={{ rangeScale: 0.7, minValue: 1 }}
+          />
         </div>
       </section>
     </main>

@@ -6,11 +6,17 @@ type TierValue = string | number | null
 
 type TierValues = Partial<Record<TierKey, TierValue>>
 
+interface NumberSelectOptions {
+  rangeScale?: number
+  minValue?: number
+  valuePrefix?: '+' | ''
+}
+
 interface NumberSelectProps {
   label: string
   level: number | string
   values: TierValues
-  rangeScale?: number
+  options?: NumberSelectOptions
 }
 
 const tierConfig: Record<TierKey, { label: string; color: string }> = {
@@ -23,8 +29,12 @@ const tierConfig: Record<TierKey, { label: string; color: string }> = {
 
 const tierOrder: TierKey[] = ['extreme', 'high', 'moderate', 'low', 'terrible']
 
-function formatSignedNumber(value: number): string {
-  return value > 0 ? `+${value}` : `${value}`
+function formatSignedNumber(value: number, valuePrefix: '+' | ''): string {
+  if (valuePrefix === '+') {
+    return value > 0 ? `+${value}` : `${value}`
+  }
+
+  return `${value}`
 }
 
 function parseNumericValues(rawValue: TierValue): number[] {
@@ -58,7 +68,11 @@ function getTierColor(value: number, tierEntries: Array<{ key: TierKey; numbers:
   return 'inherit'
 }
 
-function NumberSelect({ label, level, values, rangeScale = 0 }: NumberSelectProps) {
+function NumberSelect({ label, level, values, options }: NumberSelectProps) {
+  const rangeScale = options?.rangeScale ?? 0
+  const minValue = options?.minValue ?? Number.NEGATIVE_INFINITY
+  const valuePrefix = options?.valuePrefix ?? ''
+
   const tierEntries = tierOrder
     .filter((key) => values[key] !== undefined && values[key] !== null)
     .map((key) => ({
@@ -82,10 +96,10 @@ function NumberSelect({ label, level, values, rangeScale = 0 }: NumberSelectProp
   const midpoint = (extremeValue + terribleValue) / 2
   const spread = Number.isFinite(rangeScale) ? Math.abs(midpoint) * rangeScale : 0
 
-  const minBound = Math.floor(terribleValue - spread)
+  const minBound = Math.max(Math.floor(terribleValue - spread), minValue)
   const maxBound = Math.ceil(extremeValue + spread)
 
-  const options = Array.from(
+  const valuesRange = Array.from(
     { length: maxBound - minBound + 1 },
     (_, index) => minBound + index,
   )
@@ -93,9 +107,9 @@ function NumberSelect({ label, level, values, rangeScale = 0 }: NumberSelectProp
   const numericLevel = Number(level)
   const defaultValue =
     (Number.isFinite(numericLevel) &&
-      options.find((value) => value === Math.round(numericLevel))) ??
-    options.find((value) => value === Math.round((maxBound + minBound) / 2)) ??
-    options[0] ??
+      valuesRange.find((value) => value === Math.round(numericLevel))) ??
+    valuesRange.find((value) => value === Math.round((maxBound + minBound) / 2)) ??
+    valuesRange[0] ??
     0
 
   return (
@@ -105,12 +119,12 @@ function NumberSelect({ label, level, values, rangeScale = 0 }: NumberSelectProp
       </div>
 
       <select value={String(defaultValue)} className="tier-select__control">
-        {options.map((value) => {
+        {valuesRange.map((value) => {
           const color = getTierColor(value, tierEntries)
 
           return (
             <option key={value} value={String(value)} style={{ color }}>
-              {formatSignedNumber(value)}
+              {formatSignedNumber(value, valuePrefix)}
             </option>
           )
         })}
